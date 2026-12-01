@@ -4,7 +4,7 @@
   "description": "Simple tool to help with translations within Homey projects",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Drenso/homey-translation-helper.git"
+    "url": "git+https://github.com/drenso/homey-translation-helper.git"
   },
   "author": "Drenso <hallo@drenso.nl>",
   "contributors": [
